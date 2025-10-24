@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Logo T-Hardia">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <g transform="translate(60,60)">
+    <path d="M0-46 L6.5-38 L18-34 L20-22 L32-18 L34 -6 L26 2 L26 14 L34 22 L32 34 L20 38 L18 50 L6.5 46 L0 38 L-6.5 46 L-18 50 L-20 38 L-32 34 L-34 22 L-26 14 L-26 2 L-34 -6 L-32 -18 L-20 -22 L-18 -34 L-6.5 -38 Z"
+          fill="#2b2f3a" opacity="0.12"/>
+    <circle r="46" fill="#0b74ff" filter="url(#shadow)"/>
+    <circle r="36" fill="#ffffff"/>
+    <g fill="#0b74ff" transform="translate(-12,-10)">
+      <rect x="0" y="0" width="6" height="24" rx="1"></rect>
+      <rect x="8" y="0" width="6" height="6" rx="1"></rect>
+      <rect x="8" y="10" width="6" height="14" rx="1"></rect>
+      <rect x="22" y="0" width="6" height="24" rx="1"></rect>
+      <rect x="30" y="10" width="12" height="6" rx="1"></rect>
+      <rect x="44" y="0" width="6" height="24" rx="1"></rect>
+    </g>
+  </g>
+</svg>
